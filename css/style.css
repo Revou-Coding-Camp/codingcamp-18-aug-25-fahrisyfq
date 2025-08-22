@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0f172a;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.todo-container {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 408px;
+    text-align: center  ;
+}
+
+.form input, .form button {
+    padding: 20px;
+    margin: 5px 0;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    background: #3b82f6;
+    color: #fff;
+    cursor: pointer;
+    margin-top: 5px;
+    border-collapse: collapse;
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+    border: 2px solid #6366f1;
+}
+
+td, th {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #6366f1;
+}
+th {
+    background: #4f46e5;
+    color: #fff;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between; /* tombol kiri dan kanan */
+  margin: 15px 0;
+}
+
+.actions button {
+  padding: 10px 25px;     
+  font-size: 13px;        
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-left {
+  background-color: #4f46e5; 
+  color: white;
+}
+
+.btn-right {
+  background-color: #4f46e5; 
+  color: white;
+}
